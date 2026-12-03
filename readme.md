@@ -45,7 +45,36 @@
 2. Launch **OBS Studio**.
 3. Add a **Display Capture** source to your scene (recommended for automatic positioning).
 4. Go to **Tools** -> **Scripts** in OBS.
-5. Click the **`+`** button and select `obs-zoom-to-mouse.lua`.
+5. Click the **`+`** button and select the script file (`ZoomToMouse.Vx.x.x.lua`).
+6. In the script settings, choose your **Zoom Source** (e.g. your Display Capture).
+7. **Set up your hotkeys** (see below). Without this step, no key will zoom.
+
+---
+
+## ⌨️ Hotkeys / Shortcuts
+
+**There are no default hotkeys.** You choose the keys yourself:
+
+1. In OBS, open **File** -> **Settings** -> **Hotkeys** (macOS: **OBS** -> **Settings** -> **Hotkeys**).
+2. Type `zoom` into the filter box at the top.
+3. Click the field next to an action and press the key or key combination you want.
+4. Click **Apply**, then **OK**.
+
+| Hotkey name in OBS | What it does |
+| :--- | :--- |
+| **Toggle zoom to mouse** | Zooms in to your mouse using *Zoom Factor* (default 2x). Press again to zoom out. |
+| **Zoom to Level 1** | Zooms to Level 1 (default 1.5x). Press again to zoom out. |
+| **Zoom to Level 2** | Zooms to Level 2 (default 2x). Press again to zoom out. |
+| **Zoom to Level 3** | Zooms to Level 3 (default 3x). Press again to zoom out. |
+| **Cycle zoom level (1 -> 2 -> 3 -> off)** | Each press goes one step further, then zooms out. |
+| **Freeze/unfreeze zoom view** | While zoomed in, pauses or resumes mouse tracking. |
+
+> 💡 **Just getting started?** You only need **Toggle zoom to mouse**. All other hotkeys are optional.
+
+**Nothing happens when you press the key?**
+* Check that a **Zoom Source** is selected in **Tools** -> **Scripts**.
+* Make sure that source is part of the scene you are currently showing.
+* For more details, tick **Enable debug logging**, click **Run Setup Diagnostics** and check the **Script Log**.
 
 ---
 
